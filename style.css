@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #121212;
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+.button {
+    background-color: #ffc107;
+    color: #121212;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+header {
+    padding: 20px 50px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 0;
+}
+
+.hero h1 {
+    font-size: 72px;
+    margin: 0;
+}
+
+.hero h2 {
+    font-size: 24px;
+    font-weight: 400;
+    margin: 10px 0 30px;
+}
+
+.social-media a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+.about-me {
+    display: flex;
+    align-items: center;
+    padding: 50px;
+    gap: 50px;
+}
+
+.about-image img {
+    max-width: 400px;
+    border-radius: 10px;
+}
+
+.about-text h2 {
+    font-size: 48px;
+}
+
+.stats {
+    display: flex;
+    gap: 50px;
+    margin-top: 30px;
+}
+
+.stats div {
+    font-size: 24px;
+}
+
+.stats span {
+    font-weight: 700;
+}
+
+.recent-projects, .services {
+    text-align: center;
+    padding: 50px;
+}
+
+.recent-projects h2, .services h2 {
+    font-size: 48px;
+}
+
+.projects-grid, .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.project-card, .service-card {
+    background-color: #1e1e1e;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.project-card img, .service-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.project-card h3, .service-card h3 {
+    font-size: 24px;
+}
+
+.project-card a {
+    color: #ffc107;
+    text-decoration: none;
+    font-weight: 600;
+}
