@@ -9,16 +9,17 @@ body {
 }
 
 .button {
-    background-color: #ffc107;
-    color: #121212;
+    background-color: #1e1e1e;
+    color: #ffc107;
     padding: 10px 20px;
     text-decoration: none;
     border-radius: 5px;
     font-weight: 600;
+    border: 1px solid #ffc107;
 }
 
 header {
-    padding: 20px 50px;
+    padding: 20px 100px;
 }
 
 nav {
@@ -30,6 +31,14 @@ nav {
 .logo {
     font-size: 24px;
     font-weight: 700;
+    color: #ffffff;
+    background-color: #ffc107;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
 }
 
 nav ul {
@@ -44,8 +53,8 @@ nav ul li a {
 }
 
 .hero {
-    text-align: center;
-    padding: 100px 0;
+    text-align: left;
+    padding: 100px;
 }
 
 .hero h1 {
@@ -68,8 +77,9 @@ nav ul li a {
 .about-me {
     display: flex;
     align-items: center;
-    padding: 50px;
+    padding: 50px 100px;
     gap: 50px;
+    background-color: #1e1e1e;
 }
 
 .about-image img {
@@ -96,8 +106,8 @@ nav ul li a {
 }
 
 .recent-projects, .services {
-    text-align: center;
-    padding: 50px;
+    text-align: left;
+    padding: 50px 100px;
 }
 
 .recent-projects h2, .services h2 {
@@ -111,17 +121,35 @@ nav ul li a {
     margin-top: 30px;
 }
 
-.project-card, .service-card {
+.project-card {
     background-color: #1e1e1e;
     padding: 30px;
     border-radius: 10px;
     text-align: left;
 }
 
-.project-card img, .service-card img {
+.service-card {
+    background-color: #1e1e1e;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.project-card img {
     width: 100%;
     border-radius: 10px;
     margin-bottom: 20px;
+}
+
+.service-card img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    background-color: #2c2c2c;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 .project-card h3, .service-card h3 {
